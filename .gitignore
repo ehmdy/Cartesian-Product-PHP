@@ -1,0 +1,9 @@
+# PHP
+vendor/
+composer.lock
+
+# IDE & System Files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
